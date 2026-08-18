@@ -1,0 +1,13 @@
+public class Main {
+    public static void main(String[] args) {
+        Person[] person = {
+                new Pupil(),
+                new Teacher(),
+                new Person()
+        };
+
+        for (Person person1 : person) {
+            person1.role();
+        }
+    }
+}
